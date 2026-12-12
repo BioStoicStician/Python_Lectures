@@ -1,6 +1,7 @@
 # Python_Lectures — BME 310 (Embedded Systems Sessional)
 
-Python and Arduino serial communication lecture examples prepared for the **BME 310 (Embedded Systems Sessional)** course.
+> **Status: Archived / Not Maintained**
+> Python and Arduino serial communication lecture examples prepared for the **BME 310 (Embedded Systems Sessional)** course. Preserved here for archival and educational reference; this repository is no longer actively maintained.
 
 ## Repository Structure
 
